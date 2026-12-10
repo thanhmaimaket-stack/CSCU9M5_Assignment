@@ -1,0 +1,13 @@
+Model,Hyperparameters,Train AP,Validation AP,Validation F1
+Logistic regression,C=0.01,0.897085,0.918938,0.861538
+Logistic regression,C=0.1,0.939661,0.941171,0.878788
+Logistic regression,C=1,0.962994,0.937750,0.898551
+Logistic regression,C=10,0.963675,0.936484,0.885714
+Decision tree,"Depth=2, min leaf=5",0.876424,0.725948,0.800000
+Decision tree,"Depth=4, min leaf=5",0.970593,0.769237,0.771429
+Decision tree,"Depth=8, min leaf=5",0.982213,0.796451,0.787879
+Decision tree,"Depth=None, min leaf=1",1.000000,0.644953,0.746269
+Neural network,"Hidden units=4, alpha=0.1",1.000000,0.884512,0.892308
+Neural network,"Hidden units=8, alpha=0.1",1.000000,0.802700,0.823529
+Neural network,"Hidden units=16, alpha=0.1",1.000000,0.856006,0.852941
+Neural network,"Hidden units=16, alpha=1",0.995705,0.864779,0.840580
